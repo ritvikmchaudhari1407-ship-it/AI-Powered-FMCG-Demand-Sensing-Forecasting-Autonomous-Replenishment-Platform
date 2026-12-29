@@ -356,6 +356,6 @@ By bridging the gap between machine learning predictions and practical supply ch
 
 **Project Domain:** FMCG | Data Analytics | Artificial Intelligence | Demand Forecasting | Supply Chain Management
 
-**Author:** Your Name
+**Author:** Ritvik Chaudhari
 
-**GitHub:** [Your GitHub Profile](https://github.com/your-username)
+
